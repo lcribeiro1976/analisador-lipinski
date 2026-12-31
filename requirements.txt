@@ -1,0 +1,2 @@
+rdkit
+mysql-connector-python
