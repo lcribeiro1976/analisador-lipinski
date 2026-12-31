@@ -1,2 +1,6 @@
 rdkit
 mysql-connector-python
+echo "python-dotenv" >> requirements.txt
+git add requirements.txt
+git commit -m "chore: adiciona python-dotenv ao requirements.txt"
+git push

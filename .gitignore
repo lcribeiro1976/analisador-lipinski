@@ -1,1 +1,2 @@
 .env
+echo "__pycache__/" >> .gitignore
